@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ポートフォリオ</title>
+<link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+<h1 class="title">portfolio</h1>
+<div class="navigation">
+<ul>
+<li><a href="#about.html">About me</a></li>
+<li><a href="#work.html">The work</a></li>
+</ul>
+</div>
+<a name="about.html"></a>
+<h1 class="title">About me</h1>
+<div class="profile-container">
+<img src="img/Image.png" width="300px" alt="プロフィール画像">
+<div class="profile-details">
+<div class="profile">
+<h3>名前</h3>
+<p>岡田　紫帆華 / Okada Shihoka</p>
+</div>
+<div class="profile">
+<h3>生年月日</h3>
+<p>2004年9月3日</p>
+</div>
+<div class="profile">
+  <h3>免許</h3>
+  <p>普通自動車第一種運転免許 取得</p>
+</div>
+<div class="profile">
+<h3>資格</h3>
+<p>Microsoft Certified: Azure AI Fundamentals (AI-900) 取得</p>
+</div>
+<div class="profile">
+<h5>コーディング</h5>
+<p>HTML, CSS, PHP, JavaScriptを使用してWebサイトを制作ことができます。</p>
+<h5>使用言語・ツール</h5>
+<p>PHP,CSS,HTML,Python/ Visual Studio Code,Figma</p>
+<h4><a href="about.html">詳しく</a></h4>
+</div>
+</div>
+</div>
+<a name="work.html"></a>
+<h1 class="title">The work</h1>
+<div class="slide-container">
+    <button class="arrow left" id="prev">&#10094;</button>
+    <div class="slide-wrapper" id="slide-wrapper">
+      <img src="img/diary1.png" alt="">
+      <img src="img/diary3.png" alt="">
+      <img src="img/diary4.png" alt="">
+      <img src="img/diary5.png" alt="">
+      <img src="img/ログインシステム2024.png" alt="">
+      <img src="img/login.PNG" alt="">
+      <img src="img/自己紹介.png" alt="">
+      <img src="img/ダイエット.png" alt="">
+    </div>
+    <button class="arrow right" id="next">&#10095;</button>
+    <h5>2025年　制作展　交換日記</h5>
+    <h5>2025年　成績管理アプリ</h5>
+    <h5>2025年　自己紹介サイト</h5>
+    <h5>2025年　カロリー計算アプリ</h5>
+  
+  </div>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const wrapper = document.getElementById('slide-wrapper');
+      const images = wrapper.querySelectorAll('img');
+      const imgWidth = images[0].clientWidth;
+      let currentIndex = 0;
+  
+      const updateSlidePosition = () => {
+        wrapper.style.transform = `translateX(-${currentIndex * imgWidth}px)`;
+      };
+  
+      document.getElementById('next').addEventListener('click', () => {
+        if (currentIndex < images.length - 1) {
+          currentIndex++;
+        } else {
+          currentIndex = 0; // ループさせたい場合
+        }
+        updateSlidePosition();
+      });
+  
+      document.getElementById('prev').addEventListener('click', () => {
+        if (currentIndex > 0) {
+          currentIndex--;
+        } else {
+          currentIndex = images.length - 1; // ループさせたい場合
+        }
+        updateSlidePosition();
+      });
+    });
+  </script>
+  </body>
+</html>

@@ -1,0 +1,248 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(90deg, #f4f9ff, #f4ffff);
+   }
+   .title {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    margin-bottom: 10px; /* ← 距離を近づける */
+   }
+   ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    padding: 0;
+   }
+   li {
+    margin: 20px;
+   }
+   a {
+    text-decoration: none;
+   }
+   .me{
+    color: rgba(5, 5, 5, 0.4);
+   }
+   .navigation ul li a {
+    padding: 10px;
+    border: 2px solid rgb(211, 226, 255);
+    border-radius: 0;
+    background-color: transparent;
+    color: #000;
+    box-shadow: 0 0 8px rgba(211, 226, 255, 0.5);
+    transition: box-shadow 0.5s ease, background-color 0.5s ease;
+   }
+   .navigation ul li a:hover {
+    background-color: rgb(211, 226, 255);
+    box-shadow:
+      0 0 12px 4px rgba(211, 226, 255, 0.7),
+      0 0 20px 10px rgba(211, 226, 255, 0.4);
+    transition: box-shadow 0.8s ease, background-color 0.8s ease;
+   }
+   .profile-container {
+    display: flex;
+    justify-content: center;  /* 中央揃え（横方向） */
+    align-items: center;      /* 高さ揃え（縦方向） */
+    gap: 30px;                /* 画像と文字の間隔 */
+    padding: 20px;
+  }
+  .profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left; /* ← 中央揃えが良ければ center に */
+  }
+  
+  .profile h3 {
+    margin: 0;
+    font-size: 1.1em;
+    color: #333;
+  }
+  
+  .profile p {
+    margin: 0 0 10px;
+    color: #555;
+  }
+  
+    .profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+   }
+   .profile h3 {
+    margin: 0;
+    font-size: 1.1em;
+    color: #333;
+   }
+   .profile p {
+    margin: 0 0 10px;
+    color: #555;
+   }
+   /* スライドショーの見た目 */
+   .arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(211, 226, 255, 0.7);
+    border: none;
+    font-size: 30px;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(211, 226, 255, 0.6);
+    transition: background-color 0.3s ease;
+  }
+  
+  .arrow:hover {
+    background-color: rgba(211, 226, 255, 1);
+  }
+  
+  .arrow.left {
+    left: 10px;
+  }
+  
+  .arrow.right {
+    right: 10px;
+  }
+  
+  .slide-container {
+    position: relative;
+    width: 500px;
+    overflow: hidden;
+    margin: 0 auto;
+    padding: 15px;
+    border-radius: 25px;
+    background: white;
+    box-shadow:
+      0 0 15px 5px rgba(211, 226, 255, 0.4),
+      0 0 30px 10px rgba(211, 226, 255, 0.3);
+  }
+  
+  .slide-wrapper {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+    width: 100%; /* ←これだけだと不十分な場合がある */
+  }
+  
+  .slide-wrapper img {
+    width: 100%;
+    height: auto;
+    flex-shrink: 0;
+    object-fit: contain;
+  }
+  .box5-2 {
+    position: relative; /* タイトルの配置調整のために基準を設定 */
+    margin: 100px; /* 外側の余白（上下と中央配置） */
+    border: 2px solid rgba(211, 226, 255, 0.7); /* ボックスの線 (太さ・種類・色) */
+ }
+ 
+ .box5-2 .box-title {
+    position: absolute; /* タイトルをボックス内で絶対位置指定 */
+    top: -0.5em; /* 上方向に少し移動 */
+    left: 1em; /* 左端からの距離 */
+    background-color: #fff; /* タイトル背景色 */
+    color: rgba(26, 47, 90, 0.7); /* タイトルの文字色 */
+    padding: 0 .5em; /* タイトルの内側余白 */
+    font-weight: bold; /* タイトルのフォントを太字に */
+    line-height: 1; /* タイトルの行の高さ */
+    display: inline-block; /* タイトルの幅を内容に合わせる */
+    width: auto; /* タイトル幅を内容に応じて可変にする */
+    white-space: nowrap; /* タイトルを1行に固定 */
+    overflow: hidden; /* はみ出した部分を非表示 */
+    text-overflow: ellipsis; /* 省略記号（...）を表示 */
+ }
+ 
+ .box5-2 .box-content {
+    padding: 2em; /* ボックス内コンテンツの余白を設定 */
+ }
+ 
+ .box5-2 p {
+    margin: 0; /* 段落の余白をなくして統一感を持たせる */
+ }
+.cp_timeline04 {
+  position: relative;
+  margin: 3em auto;
+  padding-bottom: 2em;
+}
+
+.cp_timeline04:before {
+  position: absolute;
+  top: 0px;
+  top: -30px;
+  left: 45px;
+  width: 3px;
+  height: 100%;
+  content: '';
+  background: rgba(211, 226, 255, 0.7);
+}
+
+.cp_timeline04 .timeline_item {
+  margin: 0px 0px 0px 80px;
+}
+
+.cp_timeline04 .timeline_item .time_date {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.cp_timeline04 .timeline_item .time_date .time {
+  font-family: serif;
+  font-size: 6em;
+  font-weight: bold;
+  position: relative;
+  margin: 0;
+  letter-spacing: 3px;
+  color: rgba(211, 226, 255, 0.7);
+  z-index: 10;
+}
+
+.cp_timeline04 .timeline_item .time_date .time:before {
+  position: absolute;
+  top: 50%;
+  left: -42px;
+  width: 10px;
+  height: 10px;
+  content: '';
+  transform: rotate(45deg);
+  border: 3px solid rgba(211, 226, 255, 0.7);
+  background: #fff;
+}
+
+/* Adjust the flag position */
+.cp_timeline04 .timeline_item .time_date .flag {
+  font-size: 1.5em;
+  font-weight: bold;
+  margin-top: 0.5em; /* Adjust this to position the flag below the time */
+  color: rgba(26, 47, 90, 0.7);
+  z-index: 30;
+}
+
+.cp_timeline04 .timeline_item .desc {
+  font-size: 0.8em;
+  line-height: 20px;
+  margin-top: 10px;
+  padding-left: 20px;
+  border-left: 1px solid rgba(26, 47, 90, 0.7);
+  margin-bottom: 60px;
+  z-index: 30;
+}
+@media only screen and (max-width: 767px) {
+  .cp_timeline04:before {
+    left: 15px;
+  }
+  .cp_timeline04 .timeline_item .time_date .time:before {
+    left: -32px;
+  }
+  .cp_timeline04 .timeline_item {
+    margin: 0px 0px 0px 40px;
+  }
+  .cp_timeline04 .timeline_item .desc {
+    padding-left: 0px;
+    border-top: 1px solid rgba(26, 47, 90, 0.7);
+    border-left: none;
+  }
+}
